@@ -1,0 +1,22 @@
+# Keep the build context small and secret-free.
+.git/
+.github/
+.venv/
+.venv*/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Never ship secrets into an image
+.env
+.env.local
+
+# Dev-only files not needed at runtime
+tests/
+*.md
+.gitignore
+.dockerignore
+.DS_Store
