@@ -7,6 +7,8 @@
 A small multi-agent **Research Assistant** built **once** as a plain Python
 function and run **four ways**: standalone CLI, Langflow, Make, and a hosted API.
 
+![demo](assets/demo.gif)
+
 ## What this demonstrates
 
 - **Multi-agent orchestration with LangGraph** — a typed `StateGraph` wires three
