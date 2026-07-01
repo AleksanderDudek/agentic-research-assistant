@@ -1,0 +1,9 @@
+# Project tooling config. No [build-system] on purpose -- this repo is run, not
+# packaged/installed, so tests import the top-level `core`/`evals` packages
+# directly from the project root.
+
+[tool.pytest.ini_options]
+# Put the project root on sys.path so `import core` / `import evals` work under
+# a bare `pytest` invocation (not just `python -m pytest`, which adds cwd).
+pythonpath = ["."]
+testpaths = ["tests"]
